@@ -1,3 +1,18 @@
+```text
+          .~~~~..~~~~.
+        .'  ~   ~  ~  '.
+       /  ~    ~~    ~  \
+      /.~.\  o    o  /.~.\
+     (( ~  |   __   |  ~ ))
+      \\~  \  (__)  /  ~//
+       \\   '.____.'   //
+        '.   /    \   .'
+        .-'-.\____/.-'-.
+       /     |    |     \
+      (_____/|____|\_____)
+          Buddy, supervising
+```
+
 Hi, I'm Painterino.
 
 I build small desktop tools and utilities, mostly in Rust, when existing software gets too heavy or gets in the way.
